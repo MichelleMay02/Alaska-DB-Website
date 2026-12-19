@@ -1,0 +1,17 @@
+
+/* Incremental original-site upgrade: rectangular map and proposal products. */
+#map-wrap.alaska-regional-wrap{display:block!important;position:relative!important;height:auto!important;
+  max-height:none!important;aspect-ratio:auto!important;overflow:hidden;padding:0!important}
+#map-wrap.alaska-regional-wrap #map,#map-wrap.alaska-regional-wrap #marker{display:none!important}
+#regional-map{display:block;width:100%;height:auto;aspect-ratio:1000/610;cursor:crosshair}
+#regional-marker{position:absolute;pointer-events:none;z-index:3;transform:translate(-50%,-50%);
+  width:13px;height:13px;background:#f1a648;border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 1px #26353d}
+#regional-marker[hidden]{display:none!important}
+.regional-map-bar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.regional-map-title{font-size:.87rem;font-weight:600}
+.regional-map-bar button{cursor:pointer}
+.regional-map-bar button[aria-pressed="true"]{font-weight:700;color:var(--ink);border-bottom:2px solid currentColor}
+.regional-map-note{margin:7px 0 10px}
+#var.proposal-products{flex-wrap:wrap}
+#var .proposal-product[disabled]{opacity:.5;cursor:not-allowed}
+.proposal-product-note{margin:6px 20px 12px;line-height:1.5;font-size:.83rem}
